@@ -39,7 +39,7 @@ raamatud.forEach((raamat) => {
         <hr>
     `;
     });
-
+    console.log(tulemus);
     return tulemus;
 }
 
@@ -52,7 +52,7 @@ for(let kogused of raamatud) {
         kogus = kogus + 1;
     }
  }
-
+console.log(kogus);
  return kogus;
 }
 //see meetod arvutab mitu raamatut on ilmunud pärast 2000 aastat
@@ -64,6 +64,7 @@ for (let raamat of raamatud) {
         arvutus = arvutus + 1
     }
 }
+console.log(arvutus);
 return arvutus;
 }
 
